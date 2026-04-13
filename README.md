@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 中文文本摘要系统 - 工程级优化版
 
 基于 BART-base-chinese 的中文摘要项目，经过工程级优化。
@@ -122,3 +123,7 @@ python test_model.py
   }
 }
 ```
+=======
+# Transformer-
+Text Summarization Generation Based on Transformer Model
+>>>>>>> 41898a8270b1c5aec2e814156bf108b4e205e3ca
